@@ -1,0 +1,6 @@
+{
+  "parent": "gardening:block/dwarf_square_flower_pot",
+  "textures": {
+    "flower_pot": "gardening:item/dwarf_square_flower_pot_blank"
+  }
+}

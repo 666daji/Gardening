@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "gardening",
+  "version": "${version}",
+  "name": "TW`s Gardening",
+  "description": "Every plant worth looking at—and worth using, too.",
+  "authors": ["Tenacious Wonder"],
+  "contact": {
+    "homepage": "https://modrinth.com/mod/gardening",
+    "sources": "https://github.com/666daji/Gardening",
+    "issues": "https://github.com/666daji/Gardening/issues"
+  },
+  "license": "MIT",
+  "icon": "assets/gardening/icon.jpg",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-datagen": [
+      "org.gardening.client.GardeningDataGenerator"
+    ],
+    "client": [
+      "org.gardening.client.GardeningClient"
+    ],
+    "main": [
+      "org.gardening.Gardening"
+    ]
+  },
+  "mixins": [
+    "gardening.mixins.json",
+    {
+      "config": "gardening.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.9",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}

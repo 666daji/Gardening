@@ -1,0 +1,126 @@
+{
+	"format_version": "1.9.0",
+	"credit": "Made with Blockbench",
+	"texture_size": [32, 32],
+	"textures": {
+		"flower_pot": "gardening:block/high_square_flower_pot",
+		"particle": "block/flower_pot"
+	},
+	"elements": [
+		{
+			"from": [6, 0, 9],
+			"to": [11, 11, 10],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8.5, 3, 7.5]},
+			"faces": {
+				"north": {"uv": [0, 0, 2.5, 5.5], "texture": "#flower_pot"},
+				"east": {"uv": [7.5, 0, 8, 5.5], "texture": "#flower_pot"},
+				"south": {"uv": [2.5, 0, 5, 5.5], "texture": "#flower_pot"},
+				"west": {"uv": [8, 0, 8.5, 5.5], "texture": "#flower_pot"},
+				"up": {"uv": [12.5, 3.5, 10, 3], "texture": "#flower_pot"},
+				"down": {"uv": [12.5, 3.5, 10, 4], "texture": "#flower_pot"}
+			}
+		},
+		{
+			"from": [6, 0, 5],
+			"to": [11, 11, 6],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8.5, 3, 7.5]},
+			"faces": {
+				"north": {"uv": [5, 0, 7.5, 5.5], "texture": "#flower_pot"},
+				"east": {"uv": [8.5, 0, 9, 5.5], "texture": "#flower_pot"},
+				"south": {"uv": [0, 5.5, 2.5, 11], "texture": "#flower_pot"},
+				"west": {"uv": [8.5, 5.5, 9, 11], "texture": "#flower_pot"},
+				"up": {"uv": [12.5, 4.5, 10, 4], "texture": "#flower_pot"},
+				"down": {"uv": [12.5, 4.5, 10, 5], "texture": "#flower_pot"}
+			}
+		},
+		{
+			"from": [6, 0, 6],
+			"to": [7, 11, 9],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8.5, 3, 7.5]},
+			"faces": {
+				"north": {"uv": [9, 0, 9.5, 5.5], "texture": "#flower_pot"},
+				"east": {"uv": [2.5, 5.5, 4, 11], "texture": "#flower_pot"},
+				"south": {"uv": [9, 5.5, 9.5, 11], "texture": "#flower_pot"},
+				"west": {"uv": [4, 5.5, 5.5, 11], "texture": "#flower_pot"},
+				"up": {"uv": [10.5, 6.5, 10, 5], "texture": "#flower_pot"},
+				"down": {"uv": [10.5, 6.5, 10, 8], "texture": "#flower_pot"}
+			}
+		},
+		{
+			"from": [10, 0, 6],
+			"to": [11, 11, 9],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8.5, 3, 7.5]},
+			"faces": {
+				"north": {"uv": [9.5, 0, 10, 5.5], "texture": "#flower_pot"},
+				"east": {"uv": [5.5, 5.5, 7, 11], "texture": "#flower_pot"},
+				"south": {"uv": [9.5, 5.5, 10, 11], "texture": "#flower_pot"},
+				"west": {"uv": [7, 5.5, 8.5, 11], "texture": "#flower_pot"},
+				"up": {"uv": [10.5, 9.5, 10, 8], "texture": "#flower_pot"},
+				"down": {"uv": [10.5, 9.5, 10, 11], "texture": "#flower_pot"}
+			}
+		},
+		{
+			"from": [7, 0, 6],
+			"to": [10, 1, 9],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8.5, 3, 7.5]},
+			"faces": {
+				"north": {"uv": [10.5, 5, 12, 5.5], "texture": "#flower_pot"},
+				"east": {"uv": [10.5, 5.5, 12, 6], "texture": "#flower_pot"},
+				"south": {"uv": [10.5, 6, 12, 6.5], "texture": "#flower_pot"},
+				"west": {"uv": [10.5, 6.5, 12, 7], "texture": "#flower_pot"},
+				"up": {"uv": [11.5, 1.5, 10, 0], "texture": "#flower_pot"},
+				"down": {"uv": [11.5, 1.5, 10, 3], "texture": "#flower_pot"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [0, 45, 0],
+			"translation": [0, 2.75, -1.5],
+			"scale": [0.6, 0.6, 0.6]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [0, 45, 0],
+			"translation": [0, 3, -1.25],
+			"scale": [0.6, 0.6, 0.6]
+		},
+		"firstperson_righthand": {
+			"rotation": [0, 16, 0],
+			"translation": [3.25, 2.25, 0],
+			"scale": [1.45, 1, 1]
+		},
+		"firstperson_lefthand": {
+			"rotation": [0, 40, 0],
+			"translation": [3.25, 2.5, 0],
+			"scale": [1.45, 1, 1]
+		},
+		"ground": {
+			"translation": [0, 5.75, 0]
+		},
+		"gui": {
+			"rotation": [40, 45, 0],
+			"translation": [0.5, 1.5, 0],
+			"scale": [1.15, 1.15, 1.15]
+		},
+		"fixed": {
+			"translation": [0, 4.25, -1.25]
+		}
+	},
+	"groups": [
+		{
+			"name": "group",
+			"origin": [8, 8, 8],
+			"scope": 0,
+			"color": 0,
+			"children": [
+				{
+					"name": "group",
+					"origin": [8, 8, 8],
+					"scope": 0,
+					"color": 0,
+					"children": [0, 1, 2, 3, 4]
+				}
+			]
+		}
+	]
+}

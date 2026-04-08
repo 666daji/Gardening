@@ -1,0 +1,19 @@
+{
+  "itemGroup.gardening": "TW`s Gardening",
+
+  "block.gardening.pottery_table": "Pottery Table",
+  "item.gardening.cascade_flower_pot": "Cascade Flower Pot",
+  "item.gardening.dwarf_square_flower_pot": "Dwarf Square Flower Pot",
+  "item.gardening.high_square_flower_pot": "High Square Flower Pot",
+  "item.gardening.muddy_soil": "Muddy Soil",
+  "item.gardening.mycelium_soil": "Mycelium Soil",
+  "item.gardening.sand_soil": "Sand Soil",
+  "item.gardening.dirt_soil": "Dirt Soil",
+  "item.gardening.cascade_flower_pot_blank": "Cascade Flower Pot Blank",
+  "item.gardening.dwarf_square_flower_pot_blank": "Dwarf Square Flower Pot Blank",
+  "item.gardening.high_square_flower_pot_blank": "High Square Flower Pot Blank",
+
+  "container.gardening.pottery_table": "Pottery Table",
+
+  "tooltip.pottery_table.start_crafting": "Start Crafting"
+}

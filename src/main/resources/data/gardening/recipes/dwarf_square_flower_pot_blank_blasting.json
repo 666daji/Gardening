@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:blasting",
+  "ingredient": {
+    "item": "gardening:dwarf_square_flower_pot_blank"
+  },
+  "result": "gardening:dwarf_square_flower_pot",
+  "experience": 0.35,
+  "cookingtime": 100
+}

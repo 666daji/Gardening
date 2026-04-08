@@ -1,0 +1,9 @@
+{
+  "pottery_table_rotation": {
+    "sounds": [
+      "gardening:pottery_table_rotation_1",
+      "gardening:pottery_table_rotation_2"
+    ],
+    "subtitle": "subtitle.gardening.pottery_table_rotation"
+  }
+}

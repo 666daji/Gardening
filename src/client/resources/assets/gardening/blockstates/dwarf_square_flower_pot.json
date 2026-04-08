@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "facing=north,max_count=1": { "model": "gardening:block/dwarf_square_flower_pot", "y": 180 },
+    "facing=north,max_count=2": { "model": "gardening:block/dwarf_square_flower_pot_2", "y": 180 },
+
+    "facing=south,max_count=1": { "model": "gardening:block/dwarf_square_flower_pot" },
+    "facing=south,max_count=2": { "model": "gardening:block/dwarf_square_flower_pot_2" },
+
+    "facing=east,max_count=1": { "model": "gardening:block/dwarf_square_flower_pot", "y": 270 },
+    "facing=east,max_count=2": { "model": "gardening:block/dwarf_square_flower_pot_2", "y": 270 },
+
+    "facing=west,max_count=1": { "model": "gardening:block/dwarf_square_flower_pot", "y": 90 },
+    "facing=west,max_count=2": { "model": "gardening:block/dwarf_square_flower_pot_2", "y": 90 }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "gardening:soil/dwarf_square_flower_pot",
+  "textures": {
+    "soil": "minecraft:block/dirt"
+  }
+}

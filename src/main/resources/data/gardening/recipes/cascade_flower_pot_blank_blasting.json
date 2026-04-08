@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:blasting",
+  "ingredient": {
+    "item": "gardening:cascade_flower_pot_blank"
+  },
+  "result": "gardening:cascade_flower_pot",
+  "experience": 0.35,
+  "cookingtime": 100
+}

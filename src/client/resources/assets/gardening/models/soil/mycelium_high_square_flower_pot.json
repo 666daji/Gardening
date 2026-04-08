@@ -1,0 +1,6 @@
+{
+  "parent": "gardening:soil/high_square_flower_pot",
+  "textures": {
+    "soil": "minecraft:block/mycelium_top"
+  }
+}

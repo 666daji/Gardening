@@ -1,0 +1,6 @@
+{
+  "parent": "gardening:block/high_square_flower_pot",
+  "textures": {
+    "flower_pot": "gardening:item/high_square_flower_pot_blank"
+  }
+}

@@ -1,0 +1,36 @@
+{
+	"format_version": "1.9.0",
+	"credit": "Made with Blockbench",
+	"elements": [
+		{
+			"from": [6.5, 1, 6.4],
+			"to": [9.5, 5.25, 9.5],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8.1, 2.4, 8]},
+			"faces": {
+				"north": {"uv": [0, 0, 1.5, 2.125], "texture": "#soil"},
+				"east": {"uv": [0, 0, 1.55, 2.125], "texture": "#soil"},
+				"south": {"uv": [0, 0, 1.5, 2.125], "texture": "#soil"},
+				"west": {"uv": [0, 0, 1.55, 2.125], "texture": "#soil"},
+				"up": {"uv": [0, 0, 4.5, 4.55], "texture": "#soil"},
+				"down": {"uv": [0, 0, 1.5, 1.55], "texture": "#soil"}
+			}
+		}
+	],
+	"groups": [
+		{
+			"name": "group",
+			"origin": [8, 8, 8],
+			"scope": 0,
+			"color": 0,
+			"children": [
+				{
+					"name": "group",
+					"origin": [8, 8, 8],
+					"scope": 0,
+					"color": 0,
+					"children": [0]
+				}
+			]
+		}
+	]
+}

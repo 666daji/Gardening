@@ -1,0 +1,21 @@
+{
+  "itemGroup.gardening": "TW的陶艺",
+
+  "block.gardening.pottery_table": "陶艺台",
+  "item.gardening.cascade_flower_pot": "层叠花盆",
+  "item.gardening.dwarf_square_flower_pot": "矮方花盆",
+  "item.gardening.high_square_flower_pot": "高方花盆",
+  "item.gardening.muddy_soil": "泥泞培土",
+  "item.gardening.mycelium_soil": "菌丝培土",
+  "item.gardening.sand_soil": "沙质培土",
+  "item.gardening.dirt_soil": "泥土培土",
+  "item.gardening.cascade_flower_pot_blank": "层叠花盆胚",
+  "item.gardening.dwarf_square_flower_pot_blank": "矮方花盆胚",
+  "item.gardening.high_square_flower_pot_blank": "高方花盆胚",
+
+  "container.gardening.pottery_table": "陶艺台",
+
+  "tooltip.pottery_table.start_crafting": "开始制作",
+
+  "subtitle.gardening.pottery_table_rotation": "陶艺台:转动"
+}

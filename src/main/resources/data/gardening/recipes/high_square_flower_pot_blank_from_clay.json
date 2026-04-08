@@ -1,0 +1,9 @@
+{
+  "type": "gardening:pottery",
+  "ingredient": {
+    "item": "minecraft:clay_ball"
+  },
+  "result": "gardening:high_square_flower_pot_blank",
+  "inputCount": 2,
+  "craftTime": 200
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "gardening:block/cascade_flower_pot",
+  "textures": {
+    "flower_pot": "gardening:item/cascade_flower_pot_blank"
+  }
+}
