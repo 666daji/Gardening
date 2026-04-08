@@ -1,0 +1,25 @@
+{
+  "itemGroup.gardening": "TW의 도예",
+
+  "block.gardening.pottery_table": "도예 작업대",
+  "item.gardening.cascade_flower_pot": "층층 화분",
+  "item.gardening.dwarf_square_flower_pot": "낮은 사각 화분",
+  "item.gardening.high_square_flower_pot": "높은 사각 화분",
+  "item.gardening.muddy_soil": "진흙 배양토",
+  "item.gardening.mycelium_soil": "균사 배양토",
+  "item.gardening.sand_soil": "모래 배양토",
+  "item.gardening.dirt_soil": "흙 배양토",
+  "item.gardening.cascade_flower_pot_blank": "층층 화분 초벌구이",
+  "item.gardening.dwarf_square_flower_pot_blank": "낮은 사각 화분 초벌구이",
+  "item.gardening.high_square_flower_pot_blank": "높은 사각 화분 초벌구이",
+
+  "container.gardening.pottery_table": "도예 작업대",
+
+  "tooltip.pottery_table.start_crafting": "제작 시작",
+
+  "subtitle.gardening.pottery_table_rotation": "도예 작업대: 회전",
+
+  "modmenu.nameTranslation.tw-gardening": "Tw의 원예",
+  "modmenu.descriptionTranslation.tw-gardening": "모든 화분 식물이 보기 좋고 유용하게 만듭니다.",
+  "modmenu.summaryTranslation.tw-gardening": "모든 화분 식물이 보기 좋고 유용하게 만듭니다."
+}

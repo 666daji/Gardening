@@ -1,0 +1,25 @@
+{
+  "itemGroup.gardening": "TWs Töpferei",
+
+  "block.gardening.pottery_table": "Töpferbank",
+  "item.gardening.cascade_flower_pot": "Kaskaden-Blumentopf",
+  "item.gardening.dwarf_square_flower_pot": "Niedriger quadratischer Blumentopf",
+  "item.gardening.high_square_flower_pot": "Hoher quadratischer Blumentopf",
+  "item.gardening.muddy_soil": "Schlammige Erde",
+  "item.gardening.mycelium_soil": "Myzelerde",
+  "item.gardening.sand_soil": "Sandige Erde",
+  "item.gardening.dirt_soil": "Erdige Erde",
+  "item.gardening.cascade_flower_pot_blank": "Kaskaden-Blumentopf-Rohling",
+  "item.gardening.dwarf_square_flower_pot_blank": "Rohling für niedrigen quadratischen Blumentopf",
+  "item.gardening.high_square_flower_pot_blank": "Rohling für hohen quadratischen Blumentopf",
+
+  "container.gardening.pottery_table": "Töpferbank",
+
+  "tooltip.pottery_table.start_crafting": "Herstellung beginnen",
+
+  "subtitle.gardening.pottery_table_rotation": "Töpferbank: Drehen",
+
+  "modmenu.nameTranslation.tw-gardening": "TWs Gartenkunst",
+  "modmenu.descriptionTranslation.tw-gardening": "Macht jede Topfpflanze sowohl dekorativ als auch nützlich.",
+  "modmenu.summaryTranslation.tw-gardening": "Macht jede Topfpflanze sowohl dekorativ als auch nützlich."
+}

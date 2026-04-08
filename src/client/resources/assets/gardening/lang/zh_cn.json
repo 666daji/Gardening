@@ -17,5 +17,9 @@
 
   "tooltip.pottery_table.start_crafting": "开始制作",
 
-  "subtitle.gardening.pottery_table_rotation": "陶艺台:转动"
+  "subtitle.gardening.pottery_table_rotation": "陶艺台:转动",
+
+  "modmenu.nameTranslation.tw-gardening": "Tw的园艺",
+  "modmenu.descriptionTranslation.tw-gardening": "让每一盆植物既有看头，又有用场。",
+  "modmenu.summaryTranslation.tw-gardening": "让每一盆植物既有看头，又有用场。"
 }

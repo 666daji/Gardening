@@ -1,0 +1,25 @@
+{
+  "itemGroup.gardening": "Гончарное дело TW",
+
+  "block.gardening.pottery_table": "Гончарный стол",
+  "item.gardening.cascade_flower_pot": "Каскадный цветочный горшок",
+  "item.gardening.dwarf_square_flower_pot": "Низкий квадратный горшок",
+  "item.gardening.high_square_flower_pot": "Высокий квадратный горшок",
+  "item.gardening.muddy_soil": "Илистая почва",
+  "item.gardening.mycelium_soil": "Мицелиевая почва",
+  "item.gardening.sand_soil": "Песчаная почва",
+  "item.gardening.dirt_soil": "Земляная почва",
+  "item.gardening.cascade_flower_pot_blank": "Заготовка каскадного горшка",
+  "item.gardening.dwarf_square_flower_pot_blank": "Заготовка низкого квадратного горшка",
+  "item.gardening.high_square_flower_pot_blank": "Заготовка высокого квадратного горшка",
+
+  "container.gardening.pottery_table": "Гончарный стол",
+
+  "tooltip.pottery_table.start_crafting": "Начать изготовление",
+
+  "subtitle.gardening.pottery_table_rotation": "Гончарный стол: вращение",
+
+  "modmenu.nameTranslation.tw-gardening": "Садоводство от TW",
+  "modmenu.descriptionTranslation.tw-gardening": "Сделайте каждое растение в горшке и красивым, и полезным.",
+  "modmenu.summaryTranslation.tw-gardening": "Сделайте каждое растение в горшке и красивым, и полезным."
+}

@@ -1,0 +1,25 @@
+{
+  "itemGroup.gardening": "Poterie de TW",
+
+  "block.gardening.pottery_table": "Table de poterie",
+  "item.gardening.cascade_flower_pot": "Pot de fleurs en cascade",
+  "item.gardening.dwarf_square_flower_pot": "Pot de fleurs carré nain",
+  "item.gardening.high_square_flower_pot": "Pot de fleurs carré haut",
+  "item.gardening.muddy_soil": "Terre boueuse",
+  "item.gardening.mycelium_soil": "Terre mycélienne",
+  "item.gardening.sand_soil": "Terre sableuse",
+  "item.gardening.dirt_soil": "Terre ordinaire",
+  "item.gardening.cascade_flower_pot_blank": "Ébauche de pot en cascade",
+  "item.gardening.dwarf_square_flower_pot_blank": "Ébauche de pot carré nain",
+  "item.gardening.high_square_flower_pot_blank": "Ébauche de pot carré haut",
+
+  "container.gardening.pottery_table": "Table de poterie",
+
+  "tooltip.pottery_table.start_crafting": "Commencer la fabrication",
+
+  "subtitle.gardening.pottery_table_rotation": "Table de poterie : rotation",
+
+  "modmenu.nameTranslation.tw-gardening": "Jardinage de TW",
+  "modmenu.descriptionTranslation.tw-gardening": "Rendez chaque plante en pot aussi belle qu'utile.",
+  "modmenu.summaryTranslation.tw-gardening": "Rendez chaque plante en pot aussi belle qu'utile."
+}

@@ -1,0 +1,25 @@
+{
+  "itemGroup.gardening": "TWの陶芸",
+
+  "block.gardening.pottery_table": "陶芸台",
+  "item.gardening.cascade_flower_pot": "カスケード植木鉢",
+  "item.gardening.dwarf_square_flower_pot": "低い四角い植木鉢",
+  "item.gardening.high_square_flower_pot": "高い四角い植木鉢",
+  "item.gardening.muddy_soil": "泥質培土",
+  "item.gardening.mycelium_soil": "菌糸培土",
+  "item.gardening.sand_soil": "砂質培土",
+  "item.gardening.dirt_soil": "土壌培土",
+  "item.gardening.cascade_flower_pot_blank": "カスケード植木鉢の素地",
+  "item.gardening.dwarf_square_flower_pot_blank": "低い四角い植木鉢の素地",
+  "item.gardening.high_square_flower_pot_blank": "高い四角い植木鉢の素地",
+
+  "container.gardening.pottery_table": "陶芸台",
+
+  "tooltip.pottery_table.start_crafting": "製作開始",
+
+  "subtitle.gardening.pottery_table_rotation": "陶芸台：回転",
+
+  "modmenu.nameTranslation.tw-gardening": "Twの園芸",
+  "modmenu.descriptionTranslation.tw-gardening": "鉢植えを見栄えも使い勝手も良くします。",
+  "modmenu.summaryTranslation.tw-gardening": "鉢植えを見栄えも使い勝手も良くします。"
+}

@@ -1,0 +1,25 @@
+{
+  "itemGroup.gardening": "Alfarería de TW",
+
+  "block.gardening.pottery_table": "Mesa de alfarería",
+  "item.gardening.cascade_flower_pot": "Maceta en cascada",
+  "item.gardening.dwarf_square_flower_pot": "Maceta cuadrada baja",
+  "item.gardening.high_square_flower_pot": "Maceta cuadrada alta",
+  "item.gardening.muddy_soil": "Tierra fangosa",
+  "item.gardening.mycelium_soil": "Tierra con micelio",
+  "item.gardening.sand_soil": "Tierra arenosa",
+  "item.gardening.dirt_soil": "Tierra común",
+  "item.gardening.cascade_flower_pot_blank": "Base de maceta en cascada",
+  "item.gardening.dwarf_square_flower_pot_blank": "Base de maceta cuadrada baja",
+  "item.gardening.high_square_flower_pot_blank": "Base de maceta cuadrada alta",
+
+  "container.gardening.pottery_table": "Mesa de alfarería",
+
+  "tooltip.pottery_table.start_crafting": "Comenzar fabricación",
+
+  "subtitle.gardening.pottery_table_rotation": "Mesa de alfarería: girar",
+
+  "modmenu.nameTranslation.tw-gardening": "Jardinería de TW",
+  "modmenu.descriptionTranslation.tw-gardening": "Haz que cada planta en maceta sea decorativa y funcional.",
+  "modmenu.summaryTranslation.tw-gardening": "Haz que cada planta en maceta sea decorativa y funcional."
+}
